@@ -1,0 +1,10 @@
+spring:
+
+  mvc:
+    format:
+      date: dd.MM.yyyy
+
+  application:
+    name: Vacation Pay Calculator
+
+average-days-in-month: 29.4
